@@ -7,10 +7,10 @@
 
 <h2 align="center">✨ My Projects</h2>
 
-- 🎮 **[Udeos Launcher](#)**: Open-source, all-in-one non-premium Minecraft launcher featuring an addons library, local servers, skins editor, and a built-in AI assistant.
-- 🖍️ **[Shareboard](#)**: Web and mobile application offering a live, shareable collaborative board with AI generation features, designed for any workflow.
-- ⌚ **[Morse](#)**: A smartwatch application designed for small groups to communicate seamlessly through Morse code.
-- 🎬 **[AloMedia](#)**: An in-browser, non-linear video editor utilizing auto-subtitles and AI-powered clean audio tools.
+- 🎮 **[Udeos Launcher](https://github.com/Juan17la/Udeos_Launcher)**: Open-source, all-in-one non-premium Minecraft launcher featuring an addons library, local servers, skins editor, and a built-in AI assistant.
+- 🖍️ **[Shareboard](https://github.com/Juan17la/shareboard_mobile)**: Web and mobile application offering a live, shareable collaborative board with AI generation features, designed for any workflow.
+- ⌚ **[Morse](https://github.com/Juan17la/Morse)**: A smartwatch application designed for small groups to communicate seamlessly through Morse code.
+- 🎬 **[AloMedia](https://github.com/Juan17la/AloMediaReact)**: An in-browser, non-linear video editor utilizing auto-subtitles and AI-powered clean audio tools.
 
 <br/>
 
