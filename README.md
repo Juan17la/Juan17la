@@ -1,9 +1,8 @@
 <h2 align="center">👋 Hi there, I'm Juan Diego</h2>
-
-<p align="center" style="display: flex; justify-content: center; align-items: center; gap: 10px;">
-  <img src="https://ghstats.dev/api/card?username=Juan17la&hide_border=true&hide_title=true&size=compact" alt="GitHub Stats Card" />
-  <img src="https://ghstats.dev/api/langs?username=Juan17la&hide_border=true&hide_title=true&max_langs=6" alt="Top Languages" />
-</p>
+<div align="center">
+  <img src="https://readme-stats-github.pages.dev/api?username=juan17la&theme=dark">
+  <img src="https://readme-stats-github.pages.dev/api/top-langs?username=juan17la&theme=dark">
+</div>
 
 <h2 align="center">✨ My Projects</h2>
 
