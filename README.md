@@ -6,8 +6,9 @@
 
 <h2 align="center">✨ My Projects</h2>
 
-- ⌨️ **[Lazycode](https://github.com/Juan17la/lazycode)**: A light, open-source code editor and AI orchestrator in Go that runs in your terminal.
-- 🎮 **[Udeos Launcher](https://github.com/Juan17la/Udeos_Launcher)**: Open-source, all-in-one non-premium Minecraft launcher featuring an addons library, local servers, skins editor, and a built-in AI assistant.
+- ✨ 📖 **[Fander](https://github.com/Juan17la/fander)**: Local-first fanfiction and ebook reader with offline read-aloud voices. Windows, Linux, macOS and Android.
+- ✨ 🎮 **[Udeos Launcher](https://github.com/Juan17la/Udeos_Launcher)**: Open-source, all-in-one non-premium Minecraft launcher featuring an addons library, local servers, skins editor, and a built-in AI assistant.
+- 💻 **[Lazycode](https://github.com/Juan17la/lazycode)**: A light, open-source code editor and AI orchestrator in Go that runs in your terminal.
 - 🖍️ **[Shareboard](https://github.com/Juan17la/shareboard_mobile)**: Web and mobile application offering a live, shareable collaborative board with AI generation features, designed for any workflow.
 - ⌚ **[Morse](https://github.com/Juan17la/Morse)**: A smartwatch application designed for small groups to communicate seamlessly through Morse code.
 - 🎬 **[AloMedia](https://github.com/Juan17la/AloMediaReact)**: An in-browser, non-linear video editor utilizing auto-subtitles and AI-powered clean audio tools.
